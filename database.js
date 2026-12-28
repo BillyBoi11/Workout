@@ -9,7 +9,7 @@ const GAME_DATABASE = [
     players: [
       { name: "Viking. A", rekordRunk: "45 minutes", dips: "?", bench: "35", bicepCurlBar: "?", deadlift: 90, pushups: "?", floorPress: "?", pullUps: 20 },
       { name: "Melwin. A", rekordRunk: "30 minutes", dips: "?", bench: 77, bicepCurlBar: "32 (?)", deadlift: 115, pushups: 40, floorPress: 95, pullUps: "?" },
-      { name: "Billy. P", dips: 20, bench: 60, bicepCurlBar: 45, deadlift: 110, pushups: 59, floorPress: 85, pullUps: 13 },
+      { name: "Billy. P", dips: 20, bench: 60, bicepCurlBar: 40, deadlift: 110, pushups: 59, floorPress: 85, pullUps: 13 },
       { name: "Viggo. H", dips: "?", bench: 50, bicepCurlBar: "?", deadlift: 130, pushups: 7, floorPress: "?", pullUps: "?" },
       { name: "Valter. Y", rekordRunk: "1 minute", dips: "?", bench: 70, bicepCurlBar: "38 (?)", deadlift: 135, pushups: "?", floorPress: "?", pullUps: "13" },
       { name: "Adrian. O", dips: "?", bench: "?", bicepCurlBar: "?", deadlift: "?", pushups: "?", floorPress: "?", pullUps: "?" }
